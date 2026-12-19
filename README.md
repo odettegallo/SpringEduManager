@@ -3,7 +3,6 @@
 Aplicación web educativa desarrollada como parte de la evaluación del **Módulo #6: Desarrollo de aplicaciones JEE con Spring Framework** de Alkemy. El sistema permite gestionar de manera centralizada estudiantes, cursos y evaluaciones, sirviendo como base escalable para la arquitectura interna del campus.
 
 ---
-//editando
 ## 🛠️ Tecnologías y Dependencias
 * **Java** (JDK 21)
 * **Spring Boot** (v4.1.1)
